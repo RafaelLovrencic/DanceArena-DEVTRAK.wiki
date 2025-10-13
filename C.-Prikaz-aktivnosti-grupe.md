@@ -13,10 +13,11 @@ TO DO
 > * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+
+| Tjedan | Plan |
+| ------ | ---- |
+| 1.     | Prvi sastanak, raspodjela uloga, edukacija o korištenju GitHuba, definiranje osnovnih čimbenika projekta, daljnje planiranje rada |
+| 2.     | Uspostava predloška GitHub repozitorija, sastavljanje Vodiča za GitHub, upoznavanje s radom na GitHubu |
 
 # Tablica aktivnosti
 
@@ -25,32 +26,33 @@ _**Kontinuirano osvježavanje**_
 Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
+|                                 | D. Gučin | A. Jurina | K. Krznar | T. Lončarek | R. Lovrenčić | E. Rod | V. Veverec | 
+| -------------------------       |  ------- |-----------|-----------|-------------| -------------|------- | -----------|
+| Upravljanje projektom           |          |           |           |             |              |        |            |
+| Opis projektnog zadatka         |          |           |           |             |              |        |            |
+| Funkcionalni zahtjevi           |          |           |           |             |              |        |            |
+| Opis pojedinih obrazaca         |          |           |           |             |              |        |            |
+| Dijagram obrazaca               |          |           |           |             |              |        |            |
+| Sekvencijski dijagrami          |          |           |           |             |              |        |            |
+| Opis ostalih zahtjeva           |          |           |           |             |              |        |            |
+| Arhitektura i dizajn sustava    |          |           |           |             |              |        |            | 
+| Baza podataka                   |          |           |           |             |              |        |            |
+| Dijagram razreda                |          |           |           |             |              |        |            |
+| Dijagram stanja                 |          |           |           |             |              |        |            |
+| Dijagram aktivnosti             |          |           |           |             |              |        |            |
+| Dijagram komponenti             |          |           |           |             |              |        |            |
+| Korištene tehnologije i alati   |          |           |           |             |              |        |            |
+| Ispitivanje programskog rješenja|          |           |           |             |              |        |            |
+| Dijagram razmještaja            |          |           |           |             |              |        |            |
+| Upute za puštanje u pogon       |          |           |           |             |              |        |            |
+| Dnevnik sastajanja              |          |           |           |             |              |        |            |
+| Zaključak i budući rad          |          |           |           |             |              |        |            |
+| Popis literature                |          |           |           |             |              |        |            |
+| Izrada frontenda aplikacije     |          |           |           |             |              |        |            |
+| Izrada baze podataka            |          |           |           |             |              |        |            |
+| Spajanje s bazom podataka       |          |           |           |             |              |        |            |
+| Izrada prezentacije             |          |           |           |             |              |        |            |
+| Upravljanje repozitorijem       |          |           |           |             |       4      |        |            |
 
 
 # Dijagram pregleda promjena 
