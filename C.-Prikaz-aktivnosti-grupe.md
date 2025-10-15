@@ -16,10 +16,10 @@ TO DO
 * Datum: 15. listopada 2025.
 * Prisustvovali: D. Gučin, K. Krznar, T. Lončarek, R. Lovrenčić, E. Rod, V. Veverec, A. Jurina
 * Teme sastanka:
-> * pregled Tihaninog dizajna stranice.
-> * odlučivanje servera za rad.
-> * odlučivanje funkcionalnosti i izgleda stranice za prijavu i registraciju.
-> * dogovor o definiranju arhitekture baza i vrsti podataka unutar baza.
+> * pregled Tihaninog dizajna stranice
+> * odlučivanje servera za rad
+> * odlučivanje funkcionalnosti i izgleda stranice za prijavu i registraciju
+> * dogovor o definiranju arhitekture baza i vrsti podataka unutar baza
 
 # Plan rada
 
