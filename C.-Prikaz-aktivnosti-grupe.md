@@ -30,8 +30,8 @@ TO DO
 
 | Tjedan | Plan |
 | ------ | ---- |
-| 1.     | Prvi sastanak, raspodjela uloga, edukacija o korištenju GitHuba, definiranje osnovnih čimbenika projekta, daljnje planiranje rada |
-| 2.     | Uspostava predloška GitHub repozitorija, sastavljanje Vodiča za GitHub, upoznavanje s radom na GitHubu |
+| 1.     | Prvi sastanak, raspodjela uloga, edukacija o korištenju GitHuba, definiranje osnovnih elemenata projekta, daljnje planiranje rada, sastavljanje vodiča za GitHub |
+| 2.     | Prezentacija dizajna aplikacije, rasprava o izgledu i funkionalnosti stranice za prijavu i registraciju, rasprava potrebnim podacima za korisnika, rasprava o serverima za rad u timu |
 
 # Tablica aktivnosti
 
