@@ -3,7 +3,7 @@ TO DO
 # Dnevnik sastajanja
 
 1. sastanak
-* Datum: u ovom formatu: 9. listopada 2025.
+* Datum: 9. listopada 2025.
 * Prisustvovali: D. Gučin, K. Krznar, T. Lončarek, R. Lovrenčić, E. Rod 
 * Teme sastanka:
 > * opis prve teme npr.
@@ -11,6 +11,15 @@ TO DO
 >> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
 > * opis druge teme
 > * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+
+2. sastanak
+* Datum: 15. listopada 2025.
+* Prisustvovali: D. Gučin, K. Krznar, T. Lončarek, R. Lovrenčić, E. Rod, V. Veverec, A. Jurina
+* Teme sastanka:
+> * pregled Tihaninog dizajna stranice.
+> * odlučivanje servera za rad.
+> * odlučivanje funkcionalnosti i izgleda stranice za prijavu i registraciju.
+> * dogovor o definiranju arhitekture baza i vrsti podataka unutar baza.
 
 # Plan rada
 
