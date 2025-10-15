@@ -7,10 +7,10 @@ TO DO
 * Prisustvovali: D. Gučin, K. Krznar, T. Lončarek, R. Lovrenčić, E. Rod 
 * Teme sastanka:
 > * opis izgleda i funkcionalnosti web aplikacije
->> * DOBRO dogovor o elementima aplikacije i rasporedu određenih djelva tih elemenata
+>> * DOBRO dogovor o elementima aplikacije i rasporedu određenih dijelova tih elemenata
 >> * DOBRO dogovor o prvim koracima - definiranje arhitekture aplikacije, izgled stranice za prijavu i registraciju
 > * objašnjenje korištenja GitHub-a i Git-a
->> * ODLIČNO kako radi issue-si
+>> * ODLIČNO kako rade issue-si
 >> * DOBRO odrediti koje su grane potrebne i kako granati
 > * poveznica na issue: [link](https://github.com/RafaelLovrencic/DanceArena/issues/1)
 
