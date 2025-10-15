@@ -6,20 +6,25 @@ TO DO
 * Datum: 9. listopada 2025.
 * Prisustvovali: D. Gučin, K. Krznar, T. Lončarek, R. Lovrenčić, E. Rod 
 * Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+> * opis izgleda i funkcionalnosti web aplikacije
+>> * DOBRO dogovor o elementima aplikacije i rasporedu određenih djelva tih elemenata
+>> * DOBRO dogovor o prvim koracima - definiranje arhitekture aplikacije, izgled stranice za prijavu i registraciju
+> * objašnjenje korištenja GitHub-a i Git-a
+>> * ODLIČNO kako radi issue-si
+>> * DOBRO odrediti koje su grane potrebne i kako granati
+> * poveznica na issue: [link](https://github.com/RafaelLovrencic/DanceArena/issues/1)
 
 2. sastanak
 * Datum: 15. listopada 2025.
 * Prisustvovali: D. Gučin, K. Krznar, T. Lončarek, R. Lovrenčić, E. Rod, V. Veverec, A. Jurina
 * Teme sastanka:
-> * pregled Tihaninog dizajna stranice
-> * odlučivanje servera za rad
-> * odlučivanje funkcionalnosti i izgleda stranice za prijavu i registraciju
-> * dogovor o definiranju arhitekture baza i vrsti podataka unutar baza
+> * prezentacija do sad obavljenog rada
+>> * DOBRO pregled Tihaninog dizajna stranice
+>> * DOBRO odlučivanje servera za rad
+> * rasprava o sljedećim koracima
+>> * ODLIČNO odlučivanje funkcionalnosti i izgleda stranice za prijavu i registraciju
+>> * LOŠE dogovor o definiranju arhitekture baza i vrsti podataka unutar baza (dogovor baza i back enda)
+> * poveznica na issue: [link](https://github.com/RafaelLovrencic/DanceArena/issues/1)
 
 # Plan rada
 
