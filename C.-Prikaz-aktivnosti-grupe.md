@@ -41,33 +41,33 @@ _**Kontinuirano osvježavanje**_
 Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
-|                                 | D. Gučin | A. Jurina | K. Krznar | T. Lončarek | R. Lovrenčić | E. Rod | V. Veverec | 
-| -------------------------       |  ------- |-----------|-----------|-------------| -------------|------- | -----------|
-| Upravljanje projektom           |          |           |           |             |              |        |            |
-| Opis projektnog zadatka         |          |           |           |             |              |        |            |
-| Funkcionalni zahtjevi           |          |           |           |             |              |        |            |
-| Opis pojedinih obrazaca         |          |           |           |             |              |        |            |
-| Dijagram obrazaca               |          |           |           |             |              |        |            |
-| Sekvencijski dijagrami          |          |           |           |             |              |        |            |
-| Opis ostalih zahtjeva           |          |           |           |             |              |        |            |
-| Arhitektura i dizajn sustava    |          |           |           |             |              |        |            | 
-| Baza podataka                   |          |           |           |             |              |        |            |
-| Dijagram razreda                |          |           |           |             |              |        |            |
-| Dijagram stanja                 |          |           |           |             |              |        |            |
-| Dijagram aktivnosti             |          |           |           |             |              |        |            |
-| Dijagram komponenti             |          |           |           |             |              |        |            |
-| Korištene tehnologije i alati   |          |           |           |             |              |        |            |
-| Ispitivanje programskog rješenja|          |           |           |             |              |        |            |
-| Dijagram razmještaja            |          |           |           |             |              |        |            |
-| Upute za puštanje u pogon       |          |           |           |             |              |        |            |
-| Dnevnik sastajanja              |          |           |           |             |              |        |            |
-| Zaključak i budući rad          |          |           |           |             |              |        |            |
-| Popis literature                |          |           |           |             |              |        |            |
-| Izrada frontenda aplikacije     |          |           |           |             |              |        |            |
-| Izrada baze podataka            |          |           |           |             |              |        |            |
-| Spajanje s bazom podataka       |          |           |           |             |              |        |            |
-| Izrada prezentacije             |          |           |           |             |              |        |            |
-| Upravljanje repozitorijem       |          |           |           |             |       4      |        |            |
+|                                 | D. Gučin | E. Rod | V. Veverec| T. Lončarek | R. Lovrenčić | A. Jurina | K. Krznar | 
+| -------------------------       |  ------- |--------|-----------|-------------| -------------|---------- | -----------|
+| Upravljanje projektom           |          |        |           |             |              |           |            |
+| Opis projektnog zadatka         |          |        |           |             |              |           |            |
+| Funkcionalni zahtjevi           |          |        |           |             |              |           |            |
+| Opis pojedinih obrazaca         |          |        |           |             |              |           |            |
+| Dijagram obrazaca               |          |        |           |             |              |           |            |
+| Sekvencijski dijagrami          |          |        |           |             |              |           |            |
+| Opis ostalih zahtjeva           |          |        |           |             |              |           |            |
+| Arhitektura i dizajn sustava    |          |        |           |             |              |           |            | 
+| Baza podataka                   |          |        |           |             |              |           |            |
+| Dijagram razreda                |          |        |           |             |              |           |            |
+| Dijagram stanja                 |          |        |           |             |              |           |            |
+| Dijagram aktivnosti             |          |        |           |             |              |           |            |
+| Dijagram komponenti             |          |        |           |             |              |           |            |
+| Korištene tehnologije i alati   |          |        |           |             |              |           |            |
+| Ispitivanje programskog rješenja|          |        |           |             |              |           |            |
+| Dijagram razmještaja            |          |        |           |             |              |           |            |
+| Upute za puštanje u pogon       |          |        |           |             |              |           |            |
+| Dnevnik sastajanja              |          |        |           |             |              |           |            |
+| Zaključak i budući rad          |          |        |           |             |              |           |            |
+| Popis literature                |          |        |           |             |              |           |            |
+| Izrada frontenda aplikacije     |          |        |           |             |              |           |            |
+| Izrada baze podataka            |          |        |           |             |              |           |            |
+| Spajanje s bazom podataka       |          |        |           |             |              |           |            |
+| Izrada prezentacije             |          |        |           |             |              |           |            |
+| Upravljanje repozitorijem       |          |        |           |             |       4      |           |            |
 
 
 # Dijagram pregleda promjena 
