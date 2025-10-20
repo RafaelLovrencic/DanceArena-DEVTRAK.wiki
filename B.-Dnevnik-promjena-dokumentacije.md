@@ -1,7 +1,7 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Rafael Lovrenčić| 13.10.2025. |
-|  0.2 |                       |         |            |
+|  0.2 | Napravljena stranica 2. Analiza zahtjeva u Wiki | Alen Jurina i Karlo Krznar  | 20.10.2025. |
 |      |                       |         |            |
 
 
