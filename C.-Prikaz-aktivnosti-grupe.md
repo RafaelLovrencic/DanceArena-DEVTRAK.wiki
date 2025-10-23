@@ -26,6 +26,15 @@ TO DO
 >> * LOŠE dogovor o definiranju arhitekture baza i vrsti podataka unutar baza (dogovor baza i back enda)
 > * poveznica na issue: [link](https://github.com/RafaelLovrencic/DanceArena/issues/1)
 
+3. sastanak
+* Datum: 22. listopada 2025.
+* Prisustvovali: D. Gučina, K. Krznar, T. Lončarek, R. Lovrenčić, E. Rod, V. Veverec, A. Jurina
+* Teme sastanka:
+> * prezentacija do sad obavljenog rada
+>> * ODLIČNO predstavljanje funckionalnih i nefunkcionalnih zahtjeva
+>> * LOŠE predstavljanje deployanih stranica (loše postavljen link na server)
+> * rasprava o sljedećim koracima
+>> * DOBRO rasprava o UML dijagramima i popunjavanju 3. poglavlja wiki stranice
 # Plan rada
 
 | Tjedan | Plan |
