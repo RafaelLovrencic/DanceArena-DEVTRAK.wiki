@@ -32,7 +32,8 @@ TO DO
 | ------ | ---- |
 | 1.     | Prvi sastanak, raspodjela uloga, edukacija o korištenju GitHuba, definiranje osnovnih elemenata projekta, daljnje planiranje rada, sastavljanje vodiča za GitHub |
 | 2.     | Prezentacija dizajna aplikacije, rasprava o izgledu i funkionalnosti stranice za prijavu i registraciju, rasprava potrebnim podacima za korisnika, rasprava o serverima za rad u timu |
-| 3.     | Definiranje arhitekture baza podataka i načina komuniciranja back enda i baza, definiranje funkcionalnih i nefunkcionalnih zahtjeva, unašanje programske tehnologije i podjelu rada  
+| 3.     | Definiranje arhitekture baza podataka i načina komuniciranja back enda i baza, definiranje funkcionalnih i nefunkcionalnih zahtjeva, unašanje programske tehnologije i podjelu rada |
+| 4.     | Stvranje UML dijagrama i popunjavanje 3. poglavlja wiki-ja, početak rada na login stranici, početak popunjavanja 4. poglavlja wiki stranice i opisivanje arhitekture baza podataka pomoću dijagrama |
 
 # Tablica aktivnosti
 
