@@ -3,7 +3,9 @@
 |  0.1 | Napravljen predložak  |Rafael Lovrenčić| 13.10.2025. |
 |  0.2 | Napravljena stranica 2. Analiza zahtjeva u Wiki | Alen Jurina i Karlo Krznar  | 20.10.2025. |
 |  0.3 | Ispunjeno prvo poglavlje dokumentacije - Opis projektnog zadatka  | Rafael Lovrenčić    | 21.10.2025.   |
-|  0.4 | Dodan CONTRIBUTING.md | Rafael Lovrenčić | 25.10.2025. |
+|  0.4 | Upisan plan rada za 4. tjedan, upisan sažetak 3. sastanka | Emanuel Rod | 23.10.2025. |
+|  0.5 | Dodan CONTRIBUTING.md | Rafael Lovrenčić | 25.10.2025. |
+|  0.6 | Upisane UC šifre u 2. poglavlje dokumentacije | Emanuel Rod | 25.10.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
