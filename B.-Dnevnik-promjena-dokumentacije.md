@@ -7,6 +7,7 @@
 |  0.5 | Dodan CONTRIBUTING.md | Rafael Lovrenčić | 25.10.2025. |
 |  0.6 | Upisane UC šifre u 2. poglavlje dokumentacije | Emanuel Rod | 25.10.2025. |
 |  0.7 | Dovršeno prvo poglavlje dokumentacije  |  Tihana Lončarek | 29.10.2025. |
+|  0.8 | Izmjenjeni dijagrami u 3. poglavlju  | Rafael Lovrenčić | 1.11.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
