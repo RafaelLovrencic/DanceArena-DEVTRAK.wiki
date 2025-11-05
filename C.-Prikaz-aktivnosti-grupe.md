@@ -35,6 +35,26 @@ TO DO
 >> * LOŠE predstavljanje deployanih stranica (loše postavljen link na server)
 > * rasprava o sljedećim koracima
 >> * DOBRO rasprava o UML dijagramima i popunjavanju 3. poglavlja wiki stranice
+
+4. sastanak
+* Datum: 29. listopada 2025.
+* Prisustvovali: D. Gučin, E. Rod, R. Lovrenčić, V. Veverec
+* Teme sastanka:
+> * prezentacija do sad obavljenog rada
+>> * ODLIČNO predstavljanje napravljenih UML dijagrama i popunjeno 3. poglavlje
+> * rasprava o sljedećim koracima
+>> * DOBRO rasprava o popravcima UML dijagrama
+>> * DOBRO rasprava o popunjavanju 4. poglavlja wiki stranice
+
+5. sastanak
+* Datum: 5. studenog 2025.
+* Prisustvovali: E. Rod, V. Veverec, T. Lončarek
+* Teme sastanka:
+> * prezentacija do sad obavljenog rada
+>> * ODLIČNO predstavljanje popunjenog dijela 4. poglavlja
+> * rasprava o sljedećim koracima
+>> * DOBRO rasprava o popunjavanju dodatnog sadržaja 4. poglavlja wiki stranice
+>> * DOBRO rasprava o očekivanjima 1. predaje
 # Plan rada
 
 | Tjedan | Plan |
@@ -43,6 +63,7 @@ TO DO
 | 2.     | Prezentacija dizajna aplikacije, rasprava o izgledu i funkionalnosti stranice za prijavu i registraciju, rasprava potrebnim podacima za korisnika, rasprava o serverima za rad u timu |
 | 3.     | Definiranje arhitekture baza podataka i načina komuniciranja back enda i baza, definiranje funkcionalnih i nefunkcionalnih zahtjeva, unašanje programske tehnologije i podjelu rada |
 | 4.     | Stvranje UML dijagrama i popunjavanje 3. poglavlja wiki-ja, početak rada na login stranici, početak popunjavanja 4. poglavlja wiki stranice i opisivanje arhitekture baza podataka pomoću dijagrama |
+| 5.     | Definiranje backenda, osposobljavanje OAuth2 autentifikacije i MongoDB baze, stvaranje stranice za natjecanje, pisanje 4. pogavlja wiki stranice |
 
 # Tablica aktivnosti
 
