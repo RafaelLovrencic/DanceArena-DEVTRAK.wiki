@@ -75,11 +75,11 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 |                                 | D. Gučin | E. Rod | V. Veverec| T. Lončarek | R. Lovrenčić | A. Jurina | K. Krznar | 
 | -------------------------       |  ------- |--------|-----------|-------------| -------------|---------- | -----------|
 | Upravljanje projektom           |          |        |           |             |              |           |            |
-| Opis projektnog zadatka         |          |        |           |             |              |           |            |
+| Opis projektnog zadatka         |          |        |           |             |     4.5      |           |            |
 | Funkcionalni zahtjevi           |          |        |           |             |              |           |            |
 | Opis pojedinih obrazaca         |          |        |           |             |              |           |            |
-| Dijagram obrazaca               |          |        |           |             |              |           |            |
-| Sekvencijski dijagrami          |          |        |           |             |              |           |            |
+| Dijagram obrazaca               |          |        |           |             |    1.5       |           |            |
+| Sekvencijski dijagrami          |          |        |           |             |    0.5       |           |            |
 | Opis ostalih zahtjeva           |          |        |           |             |              |           |            |
 | Arhitektura i dizajn sustava    |          |        |           |             |              |           |            | 
 | Baza podataka                   |          |        |           |             |              |           |            |
@@ -96,7 +96,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Popis literature                |          |        |           |             |              |           |            |
 | Izrada frontenda aplikacije     |          |        |           |             |              |           |            |
 | Izrada baze podataka            |          |        |           |             |              |           |            |
-| Spajanje s bazom podataka       |          |        |           |             |              |           |            |
+| Spajanje s bazom podataka       |          |        |           |             |      2.5     |           |            |
 | Izrada prezentacije             |          |        |           |             |              |           |            |
 | Upravljanje repozitorijem       |          |        |           |             |       4      |           |            |
 
