@@ -75,8 +75,8 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | -------------------------       |  ------- |--------|-----------|-------------| -------------|---------- | -----------|
 | Upravljanje projektom           |          |        |           |             |              |           |            |
 | Opis projektnog zadatka         |          |        |           |             |     4.5      |           |            |
-| Funkcionalni zahtjevi           |          |        |           |             |              |           |            |
-| Opis pojedinih obrazaca         |          |        |           |             |              |           |            |
+| Funkcionalni zahtjevi           |          |        |           |             |              |     2     |            |
+| Opis pojedinih obrazaca         |          |        |           |             |              |    1.5    |            |
 | Dijagram obrazaca               |          |        |           |             |    1.5       |           |            |
 | Sekvencijski dijagrami          |          |        |           |             |    0.5       |           |            |
 | Opis ostalih zahtjeva           |          |        |           |             |              |           |            |
@@ -93,11 +93,11 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dnevnik sastajanja              |          |        |           |             |              |           |            |
 | Zaključak i budući rad          |          |        |           |             |              |           |            |
 | Popis literature                |          |        |           |             |              |           |            |
-| Izrada frontenda aplikacije     |          |        |           |             |              |           |            |
+| Izrada frontenda aplikacije     |          |        |           |             |              |    11     |            |
 | Izrada baze podataka            |          |        |           |             |              |           |            |
 | Spajanje s bazom podataka       |          |        |           |             |      4.5     |           |            |
 | Izrada prezentacije             |          |        |           |             |              |           |            |
-| Upravljanje repozitorijem       |          |        |           |             |       4      |           |            |
+| Upravljanje repozitorijem       |          |        |           |             |       4      |     1.5   |            |
 
 
 # Dijagram pregleda promjena 
