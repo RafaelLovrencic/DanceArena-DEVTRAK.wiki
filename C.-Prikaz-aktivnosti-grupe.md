@@ -97,7 +97,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram aktivnosti             |          |        |           |             |              |           |            |
 | Dijagram komponenti             |          |        |           |             |              |           |            |
 | Korištene tehnologije i alati   |    8.5    |        |           |             |              |           |      3     |
-| Ispitivanje programskog rješenja|          |        |     2      |           |              |      1.5     |       1.5    |
+| Ispitivanje programskog rješenja|          |        |     2      |     1     |              |      1.5     |       1.5    |
 | Dijagram razmještaja            |          |        |           |             |              |           |            |
 | Upute za puštanje u pogon       |          |    1    |           |             |              |           |            |
 | Dnevnik sastajanja              |          |    1    |           |             |              |           |            |
