@@ -53,6 +53,15 @@
 > * rasprava o sljedećim koracima
 >> * DOBRO rasprava o popunjavanju dodatnog sadržaja 4. poglavlja wiki stranice
 >> * DOBRO rasprava o očekivanjima 1. predaje
+
+6. sastanak
+* Datum: 12. studenog 2025.
+* Prisustvovali: E. Rod, V. Veverec, T. Lončarek, R. Lovrenčić, K. Krznar, A. Jurina, D. Gučin
+* Teme sastanka:
+> * prezentacija do sad obavljenog rada
+>> * ODLIČNO predstavljanje završne funckionalnosti aplikacije do 1. predaje
+> * rasprava o sljedećim koracima
+>> * DOBRO rasprava o crtanju dijagrama razreda
 # Plan rada
 
 | Tjedan | Plan |
@@ -62,7 +71,8 @@
 | 3.     | Definiranje arhitekture baza podataka i načina komuniciranja back enda i baza, definiranje funkcionalnih i nefunkcionalnih zahtjeva, unašanje programske tehnologije i podjelu rada |
 | 4.     | Stvranje UML dijagrama i popunjavanje 3. poglavlja wiki-ja, početak rada na login stranici, početak popunjavanja 4. poglavlja wiki stranice i opisivanje arhitekture baza podataka pomoću dijagrama |
 | 5.     | Definiranje backenda, osposobljavanje OAuth2 autentifikacije i MongoDB baze, stvaranje stranice za natjecanje, pisanje 4. poglavlja wiki stranice |
-| 6.     |    |
+| 6.     |  Dovršavanje 4. poglavlja wiki stranice te popunjavanje arhitekture projekta u 4. poglavlju wiki stranice, integracija baze u OAuth2 i login, integracija backenda i baze u stranicu za natjecanje  |
+| 7.     | Crtanje dijagrama razreda, popravljanje problema s third-party kolačićima, pisanje upute za pokretanje aplikacije |
 
 # Tablica aktivnosti
 
