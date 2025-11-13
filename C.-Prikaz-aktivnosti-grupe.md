@@ -89,7 +89,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Opis pojedinih obrazaca         |          |        |           |             |              |    1.5    |      3    |
 | Dijagram obrazaca               |    1      |    5    |           |             |    1.5       |           |            |
 | Sekvencijski dijagrami          |    2      |        |           |             |    0.5       |           |            |
-| Opis ostalih zahtjeva           |          |        |           |             |              |           |            |
+| Opis ostalih zahtjeva           |          |        |           |             |              |           |       3     |
 | Arhitektura i dizajn sustava    |          |        |      4     |             |              |           |            | 
 | Baza podataka                   |          |        |     6      |             |              |           |            |
 | Dijagram razreda                |          |    2    |           |             |              |           |            |
@@ -97,7 +97,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram aktivnosti             |          |        |           |             |              |           |            |
 | Dijagram komponenti             |          |        |           |             |              |           |            |
 | Korištene tehnologije i alati   |    8.5    |        |           |             |              |           |      4      |
-| Ispitivanje programskog rješenja|          |        |     2      |             |              |           |            |
+| Ispitivanje programskog rješenja|          |        |     2      |           |              |           |       3     |
 | Dijagram razmještaja            |          |        |           |             |              |           |            |
 | Upute za puštanje u pogon       |          |    1    |           |             |              |           |            |
 | Dnevnik sastajanja              |          |    1    |           |             |              |           |            |
