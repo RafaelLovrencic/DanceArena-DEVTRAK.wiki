@@ -73,29 +73,29 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 |                                 | D. Gučin | E. Rod | V. Veverec| T. Lončarek | R. Lovrenčić | A. Jurina | K. Krznar | 
 | -------------------------       |  ------- |--------|-----------|-------------| -------------|---------- | -----------|
-| Upravljanje projektom           |          |        |           |             |              |           |            |
-| Opis projektnog zadatka         |          |        |           |             |     4.5      |           |            |
+| Upravljanje projektom           |          |    4    |           |             |              |           |            |
+| Opis projektnog zadatka         |          |    1    |           |             |     4.5      |           |            |
 | Funkcionalni zahtjevi           |          |        |           |             |              |     2     |            |
 | Opis pojedinih obrazaca         |          |        |           |             |              |    1.5    |            |
-| Dijagram obrazaca               |          |        |           |             |    1.5       |           |            |
+| Dijagram obrazaca               |          |    5    |           |             |    1.5       |           |            |
 | Sekvencijski dijagrami          |          |        |           |             |    0.5       |           |            |
 | Opis ostalih zahtjeva           |          |        |           |             |              |           |            |
 | Arhitektura i dizajn sustava    |          |        |           |             |              |           |            | 
 | Baza podataka                   |          |        |           |             |              |           |            |
-| Dijagram razreda                |          |        |           |             |              |           |            |
+| Dijagram razreda                |          |    2    |           |             |              |           |            |
 | Dijagram stanja                 |          |        |           |             |              |           |            |
 | Dijagram aktivnosti             |          |        |           |             |              |           |            |
 | Dijagram komponenti             |          |        |           |             |              |           |            |
 | Korištene tehnologije i alati   |          |        |           |             |              |           |            |
 | Ispitivanje programskog rješenja|          |        |           |             |              |           |            |
 | Dijagram razmještaja            |          |        |           |             |              |           |            |
-| Upute za puštanje u pogon       |          |        |           |             |              |           |            |
-| Dnevnik sastajanja              |          |        |           |             |              |           |            |
+| Upute za puštanje u pogon       |          |    1    |           |             |              |           |            |
+| Dnevnik sastajanja              |          |    1    |           |             |              |           |            |
 | Zaključak i budući rad          |          |        |           |             |              |           |            |
 | Popis literature                |          |        |           |             |              |           |            |
 | Izrada frontenda aplikacije     |          |        |           |             |              |    11     |            |
 | Izrada baze podataka            |          |        |           |             |              |           |            |
-| Spajanje s bazom podataka       |          |        |           |             |      4.5     |           |            |
+| Spajanje s bazom podataka       |          |    0.5    |           |             |      4.5     |           |            |
 | Izrada prezentacije             |          |        |           |             |              |           |            |
 | Upravljanje repozitorijem       |          |        |           |             |       4      |     1.5   |            |
 
