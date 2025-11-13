@@ -91,7 +91,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Sekvencijski dijagrami          |    2      |        |           |             |    0.5       |           |            |
 | Opis ostalih zahtjeva           |          |        |           |             |              |           |       3     |
 | Arhitektura i dizajn sustava    |          |        |      4     |             |              |           |            | 
-| Baza podataka                   |          |        |     6      |             |              |           |            |
+| Baza podataka                   |          |        |     3      |             |              |           |            |
 | Dijagram razreda                |          |    2    |           |             |              |           |            |
 | Dijagram stanja                 |          |        |           |             |              |           |            |
 | Dijagram aktivnosti             |          |        |           |             |              |           |            |
@@ -104,7 +104,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Zaključak i budući rad          |          |        |           |             |              |           |            |
 | Popis literature                |          |        |           |             |              |           |            |
 | Izrada frontenda aplikacije     |          |        |           |             |              |    11     |      12   |
-| Izrada baze podataka            |          |        |      6     |             |              |           |            |
+| Izrada baze podataka            |          |        |      4     |             |              |           |            |
 | Spajanje s bazom podataka       |    2.5      |    0.5    |       4    |             |      4.5     |           |            |
 | Izrada prezentacije             |          |        |           |             |              |           |            |
 | Upravljanje repozitorijem       |          |        |           |             |       4      |     1.5   |            |
