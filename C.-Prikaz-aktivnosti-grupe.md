@@ -90,22 +90,22 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram obrazaca               |    1      |    5    |           |             |    1.5       |           |            |
 | Sekvencijski dijagrami          |    2      |        |           |             |    0.5       |           |            |
 | Opis ostalih zahtjeva           |          |        |           |             |              |           |            |
-| Arhitektura i dizajn sustava    |          |        |           |             |              |           |            | 
-| Baza podataka                   |          |        |           |             |              |           |            |
+| Arhitektura i dizajn sustava    |          |        |      4     |             |              |           |            | 
+| Baza podataka                   |          |        |     6      |             |              |           |            |
 | Dijagram razreda                |          |    2    |           |             |              |           |            |
 | Dijagram stanja                 |          |        |           |             |              |           |            |
 | Dijagram aktivnosti             |          |        |           |             |              |           |            |
 | Dijagram komponenti             |          |        |           |             |              |           |            |
 | Korištene tehnologije i alati   |    8.5    |        |           |             |              |           |      3      |
-| Ispitivanje programskog rješenja|          |        |           |             |              |           |            |
+| Ispitivanje programskog rješenja|          |        |     2      |             |              |           |            |
 | Dijagram razmještaja            |          |        |           |             |              |           |            |
 | Upute za puštanje u pogon       |          |    1    |           |             |              |           |            |
 | Dnevnik sastajanja              |          |    1    |           |             |              |           |            |
 | Zaključak i budući rad          |          |        |           |             |              |           |            |
 | Popis literature                |          |        |           |             |              |           |            |
 | Izrada frontenda aplikacije     |          |        |           |             |              |    11     |      10,5    |
-| Izrada baze podataka            |          |        |           |             |              |           |            |
-| Spajanje s bazom podataka       |    2.5      |    0.5    |           |             |      4.5     |           |            |
+| Izrada baze podataka            |          |        |      6     |             |              |           |            |
+| Spajanje s bazom podataka       |    2.5      |    0.5    |       4    |             |      4.5     |           |            |
 | Izrada prezentacije             |          |        |           |             |              |           |            |
 | Upravljanje repozitorijem       |          |        |           |             |       4      |     1.5   |            |
 
