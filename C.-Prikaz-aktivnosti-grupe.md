@@ -84,7 +84,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 |                                 | D. Gučin | E. Rod | V. Veverec| T. Lončarek | R. Lovrenčić | A. Jurina | K. Krznar | 
 | -------------------------       |  ------- |--------|-----------|-------------| -------------|---------- | -----------|
 | Upravljanje projektom           |          |    4    |           |             |              |           |            |
-| Opis projektnog zadatka         |          |    1    |           |             |     4.5      |           |            |
+| Opis projektnog zadatka         |          |    1    |           |     2       |     4.5      |           |            |
 | Funkcionalni zahtjevi           |          |        |           |             |              |     2     |      3      |
 | Opis pojedinih obrazaca         |          |        |           |             |              |    1.5    |      1.5   |
 | Dijagram obrazaca               |    1      |    5    |           |             |    1.5       |           |            |
@@ -103,7 +103,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dnevnik sastajanja              |          |    1    |           |             |              |           |            |
 | Zaključak i budući rad          |          |        |           |             |              |           |            |
 | Popis literature                |          |        |           |             |              |           |            |
-| Izrada frontenda aplikacije     |          |        |           |             |              |    11     |      11   |
+| Izrada frontenda aplikacije     |          |        |           |      5.5      |              |    11     |      11   |
 | Izrada baze podataka            |          |        |      4     |             |              |           |            |
 | Spajanje s bazom podataka       |    2.5      |    0.5    |       4    |             |      4.5     |           |            |
 | Izrada prezentacije             |          |        |           |             |              |           |            |
