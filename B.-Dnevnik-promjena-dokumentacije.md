@@ -9,8 +9,10 @@
 |  0.7 | Dovršeno prvo poglavlje dokumentacije  |  Tihana Lončarek | 29.10.2025. |
 |  0.8 | Izmjenjeni dijagrami u 3. poglavlju  | Rafael Lovrenčić | 1.11.2025. |
 |  0.9 | Upisane aktivnosti u tablicu aktivnosti (R. Lovrenčić) | Rafael Lovrenčić | 7.11.2025. |
-|  1.0 | Ispunjeno dio 4. poglavlja vezan uz arhitekturu aplikacije | Emanuel Rod | 10.11.2025. |
-|  1.1 | Upisane aktivnosti u tablicu aktivnosti (A. Jurina) | Alen Jurina | 10.11.2025. |
+|  1.0 | Ispunjen dio 4. poglavlja vezan za bazu podataka | Viktor Veverec | 10.11.2025. |
+|  1.1 | Ispunjeno dio 4. poglavlja vezan uz arhitekturu aplikacije | Emanuel Rod | 10.11.2025. |
+|  1.2 | Upisane aktivnosti u tablicu aktivnosti (A. Jurina) | Alen Jurina | 10.11.2025. |
+|  1.3 | Upisane aktivnosti u tablicu aktivnosti (V. Veverec) | Viktor Veverec | 13.11.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
