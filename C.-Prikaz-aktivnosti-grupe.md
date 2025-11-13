@@ -85,8 +85,8 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | -------------------------       |  ------- |--------|-----------|-------------| -------------|---------- | -----------|
 | Upravljanje projektom           |          |    4    |           |             |              |           |            |
 | Opis projektnog zadatka         |          |    1    |           |             |     4.5      |           |            |
-| Funkcionalni zahtjevi           |          |        |           |             |              |     2     |      2      |
-| Opis pojedinih obrazaca         |          |        |           |             |              |    1.5    |      2     |
+| Funkcionalni zahtjevi           |          |        |           |             |              |     2     |      3      |
+| Opis pojedinih obrazaca         |          |        |           |             |              |    1.5    |      3    |
 | Dijagram obrazaca               |    1      |    5    |           |             |    1.5       |           |            |
 | Sekvencijski dijagrami          |    2      |        |           |             |    0.5       |           |            |
 | Opis ostalih zahtjeva           |          |        |           |             |              |           |            |
@@ -96,14 +96,14 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram stanja                 |          |        |           |             |              |           |            |
 | Dijagram aktivnosti             |          |        |           |             |              |           |            |
 | Dijagram komponenti             |          |        |           |             |              |           |            |
-| Korištene tehnologije i alati   |    8.5    |        |           |             |              |           |      3      |
+| Korištene tehnologije i alati   |    8.5    |        |           |             |              |           |      4      |
 | Ispitivanje programskog rješenja|          |        |     2      |             |              |           |            |
 | Dijagram razmještaja            |          |        |           |             |              |           |            |
 | Upute za puštanje u pogon       |          |    1    |           |             |              |           |            |
 | Dnevnik sastajanja              |          |    1    |           |             |              |           |            |
 | Zaključak i budući rad          |          |        |           |             |              |           |            |
 | Popis literature                |          |        |           |             |              |           |            |
-| Izrada frontenda aplikacije     |          |        |           |             |              |    11     |      10,5    |
+| Izrada frontenda aplikacije     |          |        |           |             |              |    11     |      12   |
 | Izrada baze podataka            |          |        |      6     |             |              |           |            |
 | Spajanje s bazom podataka       |    2.5      |    0.5    |       4    |             |      4.5     |           |            |
 | Izrada prezentacije             |          |        |           |             |              |           |            |
