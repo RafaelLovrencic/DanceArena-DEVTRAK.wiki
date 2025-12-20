@@ -102,6 +102,7 @@
 | 5.     | Definiranje backenda, osposobljavanje OAuth2 autentifikacije i MongoDB baze, stvaranje stranice za natjecanje, pisanje 4. poglavlja wiki stranice |
 | 6.     |  Dovršavanje 4. poglavlja wiki stranice te popunjavanje arhitekture projekta u 4. poglavlju wiki stranice, integracija baze u OAuth2 i login, integracija backenda i baze u stranicu za natjecanje  |
 | 7.     | Crtanje dijagrama razreda, popravljanje problema s third-party kolačićima, pisanje upute za pokretanje aplikacije |
+| 8.     | Crtanje dijagrama stanja i akcija, definiranje dizajna dodatnih sučelja (sučelja za profil korisnika, glavna stranica, stranica za dodatne informacije o natjecanju) |
 
 # Tablica aktivnosti
 
