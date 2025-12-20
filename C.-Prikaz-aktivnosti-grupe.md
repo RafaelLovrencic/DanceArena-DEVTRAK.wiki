@@ -62,8 +62,37 @@
 >> * ODLIČNO predstavljanje završne funckionalnosti aplikacije do 1. predaje
 > * rasprava o sljedećim koracima
 >> * DOBRO rasprava o crtanju dijagrama razreda
-# Plan rada
 
+7. sastanak
+* Datum: 10. prosinca 2025.
+* Prisuistvovali: E. Rod, T. Lončarek
+* Teme sastanka:
+> * prezentacija do sad obavljenog rada
+>> * ODLIČNO komentari o prvoj predaji
+> * rasprava o sljedećim koracima
+>> * ODLIČNO rasprava o tome koja poglavlja wiki stranice sljedeće treba popuniti
+
+8. sastanak
+* Datum: 13. prosinca 2025.
+* Prisuistvovali: E. Rod, A. Jurina, V. Veverec
+* Teme sastanka:
+> * prezentacija do sad obavljenog rada
+>> * ODLIČNO komentari o prvoj predaji
+> * rasprava o sljedećim koracima
+>> * ODLIČNO rasprava o tome koja poglavlja wiki stranice sljedeće treba popuniti
+>> * DOBRO rasprava o problemu nemogućnosti pokretanja aplikacije na većini browsera
+>> * ODLIČNO rasprava o funkcijskim i nefunkcijskim zahtjevima koje trebamo još dodati
+
+9. sastanak
+* Datum: 17. prosinca 2025.
+* Prisuistvovali: E. Rod, A. Jurina
+* Teme sastanka:
+> * prezentacija do sad obavljenog rada
+>> * ODLIČNO komentari o dovršenom 4. poglavlju wiki stranice
+> * rasprava o sljedećim koracima
+>> * ODLIČNO rasprava o postavljenim pitanjima na prošlom sastanku
+
+# Plan rada
 | Tjedan | Plan |
 | ------ | ---- |
 | 1.     | Prvi sastanak, raspodjela uloga, edukacija o korištenju GitHuba, definiranje osnovnih elemenata projekta, daljnje planiranje rada, sastavljanje vodiča za GitHub |
