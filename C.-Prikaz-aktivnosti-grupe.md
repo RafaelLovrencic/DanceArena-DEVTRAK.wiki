@@ -29,7 +29,7 @@
 * Prisustvovali: D. Gučina, K. Krznar, T. Lončarek, R. Lovrenčić, E. Rod, V. Veverec, A. Jurina
 * Teme sastanka:
 > * prezentacija do sad obavljenog rada
->> * ODLIČNO predstavljanje funckionalnih i nefunkcionalnih zahtjeva
+>> * ODLIČNO predstavljanje funkcionalnih i nefunkcionalnih zahtjeva
 >> * LOŠE predstavljanje deployanih stranica (loše postavljen link na server)
 > * rasprava o sljedećim koracima
 >> * DOBRO rasprava o UML dijagramima i popunjavanju 3. poglavlja wiki stranice
@@ -59,13 +59,13 @@
 * Prisustvovali: E. Rod, V. Veverec, T. Lončarek, R. Lovrenčić, K. Krznar, A. Jurina, D. Gučin
 * Teme sastanka:
 > * prezentacija do sad obavljenog rada
->> * ODLIČNO predstavljanje završne funckionalnosti aplikacije do 1. predaje
+>> * ODLIČNO predstavljanje završne funkcionalnosti aplikacije do 1. predaje
 > * rasprava o sljedećim koracima
 >> * DOBRO rasprava o crtanju dijagrama razreda
 
 7. sastanak
 * Datum: 10. prosinca 2025.
-* Prisuistvovali: E. Rod, T. Lončarek
+* Prisustvovali: E. Rod, T. Lončarek
 * Teme sastanka:
 > * prezentacija do sad obavljenog rada
 >> * ODLIČNO komentari o prvoj predaji
@@ -74,7 +74,7 @@
 
 8. sastanak
 * Datum: 13. prosinca 2025.
-* Prisuistvovali: E. Rod, A. Jurina, V. Veverec
+* Prisustvovali: E. Rod, A. Jurina, V. Veverec
 * Teme sastanka:
 > * prezentacija do sad obavljenog rada
 >> * ODLIČNO komentari o prvoj predaji
@@ -85,7 +85,7 @@
 
 9. sastanak
 * Datum: 17. prosinca 2025.
-* Prisuistvovali: E. Rod, A. Jurina
+* Prisustvovali: E. Rod, A. Jurina
 * Teme sastanka:
 > * prezentacija do sad obavljenog rada
 >> * ODLIČNO komentari o dovršenom 4. poglavlju wiki stranice
@@ -96,9 +96,9 @@
 | Tjedan | Plan |
 | ------ | ---- |
 | 1.     | Prvi sastanak, raspodjela uloga, edukacija o korištenju GitHuba, definiranje osnovnih elemenata projekta, daljnje planiranje rada, sastavljanje vodiča za GitHub |
-| 2.     | Prezentacija dizajna aplikacije, rasprava o izgledu i funkionalnosti stranice za prijavu i registraciju, rasprava potrebnim podacima za korisnika, rasprava o serverima za rad u timu |
+| 2.     | Prezentacija dizajna aplikacije, rasprava o izgledu i funkcionalnosti stranice za prijavu i registraciju, rasprava potrebnim podacima za korisnika, rasprava o serverima za rad u timu |
 | 3.     | Definiranje arhitekture baza podataka i načina komuniciranja back enda i baza, definiranje funkcionalnih i nefunkcionalnih zahtjeva, unašanje programske tehnologije i podjelu rada |
-| 4.     | Stvranje UML dijagrama i popunjavanje 3. poglavlja wiki-ja, početak rada na login stranici, početak popunjavanja 4. poglavlja wiki stranice i opisivanje arhitekture baza podataka pomoću dijagrama |
+| 4.     | Stvaranje UML dijagrama i popunjavanje 3. poglavlja wikija, početak rada na login stranici, početak popunjavanja 4. poglavlja wiki stranice i opisivanje arhitekture baza podataka pomoću dijagrama |
 | 5.     | Definiranje backenda, osposobljavanje OAuth2 autentifikacije i MongoDB baze, stvaranje stranice za natjecanje, pisanje 4. poglavlja wiki stranice |
 | 6.     |  Dovršavanje 4. poglavlja wiki stranice te popunjavanje arhitekture projekta u 4. poglavlju wiki stranice, integracija baze u OAuth2 i login, integracija backenda i baze u stranicu za natjecanje  |
 | 7.     | Crtanje dijagrama razreda, popravljanje problema s third-party kolačićima, pisanje upute za pokretanje aplikacije |
