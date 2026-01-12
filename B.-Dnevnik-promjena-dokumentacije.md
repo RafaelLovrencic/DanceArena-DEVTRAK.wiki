@@ -18,3 +18,4 @@
 |  1.6 | Ispunjeno 5. poglavlje dokumentacije | Emanuel Rod | 4.1.2026. |
 |  1.7 | Lektura dokumentacije | Rafael Lovrenčić | 5.1.2026. |
 |  1.8 | Dovršena izrada README.md | Rafael Lovrenčić | 8.1.2026. |
+|  1.9 | Popravljeni dijagrami stanja i razmještaja | 12.1.2026. |
