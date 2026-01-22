@@ -92,6 +92,42 @@
 > * rasprava o sljedećim koracima
 >> * ODLIČNO rasprava o postavljenim pitanjima na prošlom sastanku
 
+9. sastanak
+* Datum: 17. prosinca 2025.
+* Prisustvovali: E. Rod, A. Jurina
+* Teme sastanka:
+> * prezentacija do sad obavljenog rada
+>> * ODLIČNO komentari o dovršenom 4. poglavlju wiki stranice
+> * rasprava o sljedećim koracima
+>> * ODLIČNO rasprava o postavljenim pitanjima na prošlom sastanku
+
+10. sastanak
+* Datum: 7. siječnja 2026.
+* Prisustvovali: E. Rod
+* Teme sastanka:
+> * prezentacija do sad obavljenog rada
+>> * ODLIČNO komentari o dijagramu stanja, komponenti i razmještaja
+> * rasprava o sljedećim koracima
+>> * ODLIČNO rasprava o popravku tih dijagrama
+
+11. sastanak
+* Datum: 14. siječnja 2026.
+* Prisustvovali: D. Gučin, K. Krznar, T. Lončarek, R. Lovrenčić, E. Rod, V. Veverec, A. Jurina
+* Teme sastanka:
+> * prezentacija do sad obavljenog rada
+>> * ODLIČNO prezentacija do sad obavljenog rada
+> * rasprava o sljedećim koracima
+>> * ODLIČNO rasprava o implementaciji admina
+>> * DOBRO rasprava o rješavanju problema cookija
+
+12. sastanak
+* Datum: 21. siječnja 2026.
+* Prisustvovali: E. Rod, A. Jurina
+* Teme sastanka:
+> * prezentacija do sad obavljenog rada
+>> * ODLIČNO pitanja o nekim specifičnostima projekta (funkcionalnost admina, funkcionalnost organizatora)
+>> * ODLIČNO rasprava o testiranju
+
 # Plan rada
 | Tjedan | Plan |
 | ------ | ---- |
