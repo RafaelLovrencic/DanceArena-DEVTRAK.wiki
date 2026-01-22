@@ -26,7 +26,7 @@
 
 3. sastanak
 * Datum: 22. listopada 2025.
-* Prisustvovali: D. Gučina, K. Krznar, T. Lončarek, R. Lovrenčić, E. Rod, V. Veverec, A. Jurina
+* Prisustvovali: D. Gučin, K. Krznar, T. Lončarek, R. Lovrenčić, E. Rod, V. Veverec, A. Jurina
 * Teme sastanka:
 > * prezentacija do sad obavljenog rada
 >> * ODLIČNO predstavljanje funkcionalnih i nefunkcionalnih zahtjeva
@@ -162,10 +162,10 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram stanja                 |          |    2   |           |             |              |           |            |
 | Dijagram aktivnosti             |          |    3   |           |             |              |           |            |
 | Dijagram komponenti             |          |    3   |           |             |              |           |            |
-| Korištene tehnologije i alati   |    8.5   |    2   |           |             |              |      3    |      3     |
-| Ispitivanje programskog rješenja|          |    1   |     3     |     1       |              |      2.5  |       1.5  |
+| Korištene tehnologije i alati   |    22    |    2   |           |             |              |      3    |      3     |
+| Ispitivanje programskog rješenja|   1      |    1   |     3     |     1       |              |      2.5  |       1.5  |
 | Dijagram razmještaja            |          |    2   |           |             |              |           |            |
-| Upute za puštanje u pogon       |          |        |           |             |              |           |            |
+| Upute za puštanje u pogon       |    3     |        |           |             |              |           |            |
 | Dnevnik sastajanja              |          |    2   |           |             |              |           |            |
 | Zaključak i budući rad          |          |    3   |           |             |              |           |            |
 | Popis literature                |          |  0.5   |           |             |              |           |            |
