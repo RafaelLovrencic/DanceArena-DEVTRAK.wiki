@@ -169,9 +169,9 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dnevnik sastajanja              |          |    2   |           |             |              |           |            |
 | Zaključak i budući rad          |          |    3   |           |             |              |           |            |
 | Popis literature                |          |  0.5   |           |             |              |           |            |
-| Izrada frontenda aplikacije     |          |        |           |      12     |              |    35     |      11    |
+| Izrada frontenda aplikacije     |          |        |           |      12     |              |    35     |      23    |
 | Izrada baze podataka            |          |        |      4    |             |              |           |            |
-| Spajanje s bazom podataka       |    2.5   |    0.5 |       4   |             |      4.5     |           |            |
+| Spajanje s bazom podataka       |    2.5   |    0.5 |       4   |             |      4.5     |           |      2     |
 | Izrada prezentacije             |          |        |           |      3.5    |              |           |            |
 | Upravljanje repozitorijem       |          |        |           |             |       5      |     2     |            |
 
