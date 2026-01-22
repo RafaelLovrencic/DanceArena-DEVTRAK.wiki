@@ -19,3 +19,5 @@
 |  1.7 | Lektura dokumentacije | Rafael Lovrenčić | 5.1.2026. |
 |  1.8 | Dovršena izrada README.md | Rafael Lovrenčić | 8.1.2026. |
 |  1.9 | Popravljeni dijagrami stanja i razmještaja | 12.1.2026. |
+|  2.0 | Upisani testni primjeri aplikacije | 17.1.2026. |
+|  2.1 | Objavljene upute za izgradnju aplikacije | 21.1.2026. |
