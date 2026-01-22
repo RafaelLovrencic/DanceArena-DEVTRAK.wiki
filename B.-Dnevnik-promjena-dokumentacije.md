@@ -21,3 +21,4 @@
 |  1.9 | Popravljeni dijagrami stanja i razmještaja | Emanuel Rod | 12.1.2026. |
 |  2.0 | Upisani testni primjeri aplikacije | Emanuel Rod | 17.1.2026. |
 |  2.1 | Objavljene upute za izgradnju aplikacije | Dorijan Gučin | 21.1.2026. |
+| 2.2  | Izmjenjeno 4. poglavlje dokumentacije u skladu s finalnom strukturom projekta | Viktor Veverec | 22.1.2026. |
