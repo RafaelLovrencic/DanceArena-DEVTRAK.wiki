@@ -149,26 +149,26 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 |                                 | D. Gučin | E. Rod | V. Veverec| T. Lončarek | R. Lovrenčić | A. Jurina | K. Krznar | 
 | -------------------------       |  ------- |--------|-----------|-------------| -------------|---------- | -----------|
-| Upravljanje projektom           |          |    4   |           |             |              |           |            |
+| Upravljanje projektom           |          |    10  |           |             |              |           |            |
 | Opis projektnog zadatka         |          |    1   |           |     2       |     4.5      |           |            |
 | Funkcionalni zahtjevi           |          |        |           |             |              |     2     |      3     |
 | Opis pojedinih obrazaca         |          |        |           |             |              |    1.5    |      1.5   |
 | Dijagram obrazaca               |    1     |    5   |           |             |    1.5       |           |            |
-| Sekvencijski dijagrami          |    2     |        |           |             |    0.5       |           |            |
+| Sekvencijski dijagrami          |    2     |    2   |           |             |    0.5       |           |            |
 | Opis ostalih zahtjeva           |          |        |           |             |              |    1.5    |       1.5  |
 | Arhitektura i dizajn sustava    |          |        |           |             |              |           |            | 
 | Baza podataka                   |          |        |     3     |             |              |           |            |
 | Dijagram razreda                |          |    2   |           |             |              |           |            |
-| Dijagram stanja                 |          |        |           |             |              |           |            |
-| Dijagram aktivnosti             |          |        |           |             |              |           |            |
-| Dijagram komponenti             |          |        |           |             |              |           |            |
-| Korištene tehnologije i alati   |    8.5   |        |           |             |              |           |      3     |
-| Ispitivanje programskog rješenja|          |        |     2     |     1       |              |      1.5  |       1.5  |
-| Dijagram razmještaja            |          |        |           |             |              |           |            |
-| Upute za puštanje u pogon       |          |    1   |           |             |              |           |            |
-| Dnevnik sastajanja              |          |    1   |           |             |              |           |            |
-| Zaključak i budući rad          |          |        |           |             |              |           |            |
-| Popis literature                |          |        |           |             |              |           |            |
+| Dijagram stanja                 |          |    2   |           |             |              |           |            |
+| Dijagram aktivnosti             |          |    3   |           |             |              |           |            |
+| Dijagram komponenti             |          |    3   |           |             |              |           |            |
+| Korištene tehnologije i alati   |    8.5   |    2   |           |             |              |           |      3     |
+| Ispitivanje programskog rješenja|          |    1   |     2     |     1       |              |      1.5  |       1.5  |
+| Dijagram razmještaja            |          |    2   |           |             |              |           |            |
+| Upute za puštanje u pogon       |          |        |           |             |              |           |            |
+| Dnevnik sastajanja              |          |    2   |           |             |              |           |            |
+| Zaključak i budući rad          |          |    3   |           |             |              |           |            |
+| Popis literature                |          |  0.5   |           |             |              |           |            |
 | Izrada frontenda aplikacije     |          |        |           |      5.5    |              |    11     |      11    |
 | Izrada baze podataka            |          |        |      4    |             |              |           |            |
 | Spajanje s bazom podataka       |    2.5   |    0.5 |       4   |             |      4.5     |           |            |
