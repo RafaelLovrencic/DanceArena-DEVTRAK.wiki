@@ -162,18 +162,18 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram stanja                 |          |    2   |           |             |              |           |            |
 | Dijagram aktivnosti             |          |    3   |           |             |              |           |            |
 | Dijagram komponenti             |          |    3   |           |             |              |           |            |
-| Korištene tehnologije i alati   |    8.5   |    2   |           |             |              |           |      3     |
-| Ispitivanje programskog rješenja|          |    1   |     2     |     1       |              |      1.5  |       1.5  |
+| Korištene tehnologije i alati   |    8.5   |    2   |           |             |              |      3    |      3     |
+| Ispitivanje programskog rješenja|          |    1   |     2     |     1       |              |      2.5  |       1.5  |
 | Dijagram razmještaja            |          |    2   |           |             |              |           |            |
 | Upute za puštanje u pogon       |          |        |           |             |              |           |            |
 | Dnevnik sastajanja              |          |    2   |           |             |              |           |            |
 | Zaključak i budući rad          |          |    3   |           |             |              |           |            |
 | Popis literature                |          |  0.5   |           |             |              |           |            |
-| Izrada frontenda aplikacije     |          |        |           |      12    |              |    11     |      11    |
+| Izrada frontenda aplikacije     |          |        |           |      12     |              |    35     |      11    |
 | Izrada baze podataka            |          |        |      4    |             |              |           |            |
 | Spajanje s bazom podataka       |    2.5   |    0.5 |       4   |             |      4.5     |           |            |
-| Izrada prezentacije             |          |        |           |      3.5      |              |           |            |
-| Upravljanje repozitorijem       |          |        |           |             |       5      |     1.5   |            |
+| Izrada prezentacije             |          |        |           |      3.5    |              |           |            |
+| Upravljanje repozitorijem       |          |        |           |             |       5      |     2     |            |
 
 
 # Dijagram pregleda promjena 
