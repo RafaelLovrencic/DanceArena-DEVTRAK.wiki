@@ -178,7 +178,9 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 # Dijagram pregleda promjena 
 
-[[https://github.com/RafaelLovrencic/DanceArena-DEVTRAK/dijagrami/commits.png|alt=commits]]
+[[https://github.com/RafaelLovrencic/DanceArena-DEVTRAK/blob/master/dijagrami/commits.png|alt=commits]]
+
+[[https://github.com/RafaelLovrencic/DanceArena-DEVTRAK/blob/master/dijagrami/branches.png|alt=branching]]
 
 # Ključni izazovi i rješenja
 
