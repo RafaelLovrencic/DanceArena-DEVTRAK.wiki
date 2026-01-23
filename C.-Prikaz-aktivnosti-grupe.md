@@ -185,6 +185,26 @@ na stavku Contributors.
 
 # Ključni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+## Izazovi
+- Nemogućnost pokretanja aplikacije na modernim preglednicima zbog odbijanja 3rd-party cookija
+- Problemi s autentifikacijom pri deployanju frontenda i backenda na odvojene servere
+- Nestabilnost Render platforme (gašenje servisa, spor deployment, nepostavljanje aktualnog koda)
+- Potreba za čestim manualnim deploymentom
+- Problemi s povezivanjem na MongoDB Atlas preko FER mreže
+- Zbunjujući prekidi rada zbog nemogućnosti spajanja na bazu
+- Blokiranje SMTP protokola na Renderu
+- Nedostatak iskustva s CORS-om, cookijima, tokenima i deployanjem
+- Problemi s privatnošću i sigurnošću podataka (3rd-party cookie restrikcije)
+- Neujednačena i nestandardizirana uporaba Gita u timskom radu
+
+## Rješenja
+- Prelazak s cookija na token-based autentifikaciju
+- Spremanje tokena u preglednik uz dodatne sigurnosne mehanizme (fingerprint)
+- Korištenje HTTP API-ja za slanje e-mailova umjesto SMTP-a
+- Manualni deployment kao privremeno rješenje problema s Renderom
+- Analiza mrežnih ograničenja i korištenje alternativnih mreža za spajanje na MongoDB Atlas
+- Učenje i primjena REST API arhitekture za povezivanje frontenda i backenda
+- Detaljnije proučavanje dokumentacije vanjskih servisa
+- Sustavno otkrivanje i ispravljanje bugova kroz iterativni razvoj
+- Poboljšanje timske suradnje kroz jasniju raspodjelu uloga i zadataka
+- Prepoznavanje potrebe za industrijskim standardima
