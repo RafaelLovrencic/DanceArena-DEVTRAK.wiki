@@ -173,7 +173,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Izrada baze podataka            |          |        |     9     |             |              |           |            |
 | Spajanje s bazom podataka       |    2.5   |    0.5 |       7   |             |      10      |           |      2     |
 | Izrada prezentacije             |          |        |           |      3.5    |              |           |            |
-| Upravljanje repozitorijem       |          |        |           |             |       9.25   |     2     |            |
+| Upravljanje repozitorijem       |          |        |           |             |       10     |     2     |            |
 
 
 # Dijagram pregleda promjena 
